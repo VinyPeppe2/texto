@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formatador de Texto</title>
+        <link href="style.css" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <h1 class="formatText">📝Formatador de Texto</h1>
+        <textarea class="areaText" placeholder="Digite aqui o texto..." rows="6" cols="50"></textarea>
+        <div class="optionText">
+            <label><input type="radio" id="maiuscula" name="format">Maiúscula</label>
+            <label><input type="radio" id="minuscula" name="format">Minúscula</label>
+            <label><input type="radio" id="capitalize" name="format">Pri-Maiúscula</label>
+            <br>
+        <div>
+                <button id="bTransform" onclick="formatarText()">Formatar</button>
+                <button id="bCopy" onclick="copiarTexto()">Copiar</button>
+            </div>
+            <h2 id="result"></h2>
+        </div>
+    <footer><i>&copy Peppe 2025 - Todos os direitos reservados</i></footer>
+    <script src="main.js"></script>
+    </body>
+</html>
